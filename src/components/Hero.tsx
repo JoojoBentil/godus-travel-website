@@ -55,6 +55,12 @@ export default function Hero({
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
+            <Link
+              href="/plan-your-trip"
+              className="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full text-base font-bold shadow-xl"
+            >
+              ✈️ Plan Your Trip — Free Quote
+            </Link>
             <a
               href={getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE)}
               target="_blank"
@@ -64,12 +70,6 @@ export default function Hero({
               <MessageCircle size={20} />
               Book Now on WhatsApp
             </a>
-            <Link
-              href="/destinations"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/30 text-white px-7 py-4 rounded-full text-base font-semibold transition-all duration-200"
-            >
-              Explore Destinations
-            </Link>
           </div>
         </div>
       )}

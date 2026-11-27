@@ -94,6 +94,16 @@ export const galleryVideos: VideoItem[] = [
     src: '/videos/video5_polished_with_watermark.mp4',
     caption: 'Your Journey Begins Here',
   },
+  {
+    id: 'v6',
+    src: '/videos/video6_polished_with_watermark.mp4',
+    caption: 'Godus Travel Experiences',
+  },
+  {
+    id: 'v7',
+    src: '/videos/video7_polished_with_watermark.mp4',
+    caption: 'Travel With Confidence',
+  },
 ];
 
 export const galleryCategories = [

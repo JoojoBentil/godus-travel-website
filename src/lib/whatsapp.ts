@@ -1,13 +1,7 @@
 const WHATSAPP_NUMBER = '233593253001';
 
-/**
- * Generates a WhatsApp URL with an optional pre-filled message.
- * Opens in a new browser tab.
- */
 export function getWhatsAppUrl(message?: string): string {
-  const encoded = message
-    ? `?text=${encodeURIComponent(message)}`
-    : '';
+  const encoded = message ? `?text=${encodeURIComponent(message)}` : '';
   return `https://wa.me/${WHATSAPP_NUMBER}${encoded}`;
 }
 
@@ -44,6 +38,72 @@ export function getContactFormWhatsAppUrl(data: {
     data.travellers ? `*Number of Travellers:* ${data.travellers}` : null,
     data.message ? `*Message:* ${data.message}` : null,
   ].filter(Boolean);
+  return getWhatsAppUrl(lines.join('\n'));
+}
+
+export interface TripEnquiryData {
+  // Personal
+  fullName: string;
+  phone: string;
+  email: string;
+  // Trip
+  departureCountry: string;
+  destination: string;
+  travelDate: string;
+  returnDate: string;
+  travellers: string;
+  // Budget
+  budget: string;
+  currency: string;
+  budgetType: 'per-person' | 'entire-trip' | '';
+  // Purpose
+  purpose: string;
+  // Extra
+  message: string;
+}
+
+export function getTripEnquiryWhatsAppUrl(data: TripEnquiryData): string {
+  const purposeLabels: Record<string, string> = {
+    holiday:   'Holiday / Vacation',
+    business:  'Business Travel',
+    family:    'Family Visit',
+    study:     'Study / Education',
+    religious: 'Religious Travel (Umrah/Hajj)',
+    medical:   'Medical Travel',
+    other:     'Other',
+  };
+
+  const budgetLine = data.budget
+    ? `${data.currency} ${data.budget}${data.budgetType === 'per-person' ? ' per person' : data.budgetType === 'entire-trip' ? ' (entire trip)' : ''}`
+    : 'Not specified';
+
+  const lines = [
+    `Hello Godus Travel And Tour,`,
+    ``,
+    `I would like to request a travel quotation.`,
+    ``,
+    `*━━ Customer Details ━━*`,
+    `*Full Name:* ${data.fullName}`,
+    `*Phone:* ${data.phone}`,
+    data.email ? `*Email:* ${data.email}` : null,
+    ``,
+    `*━━ Trip Details ━━*`,
+    `*Departure Country:* ${data.departureCountry}`,
+    `*Destination:* ${data.destination}`,
+    `*Travel Date:* ${data.travelDate}`,
+    data.returnDate ? `*Return Date:* ${data.returnDate}` : null,
+    `*Number of Travellers:* ${data.travellers}`,
+    `*Travel Purpose:* ${purposeLabels[data.purpose] ?? data.purpose}`,
+    ``,
+    `*━━ Budget ━━*`,
+    `*Estimated Budget:* ${budgetLine}`,
+    ``,
+    data.message ? `*━━ Additional Message ━━*\n${data.message}` : null,
+    ``,
+    `Please contact me with available travel packages and costs.`,
+    ``,
+    `Thank you.`,
+  ].filter((l) => l !== null);
 
   return getWhatsAppUrl(lines.join('\n'));
 }

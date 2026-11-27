@@ -11,13 +11,17 @@ import { getWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 import FooterYear from './FooterYear';
 
 const quickLinks = [
-  { label: 'Home', href: '/' },
-  { label: 'About Us', href: '/about' },
-  { label: 'Our Services', href: '/services' },
-  { label: 'Destinations', href: '/destinations' },
-  { label: 'Gallery', href: '/gallery' },
-  { label: 'FAQ', href: '/faq' },
-  { label: 'Contact Us', href: '/contact' },
+  { label: 'Home',           href: '/'               },
+  { label: 'About Us',       href: '/about'           },
+  { label: 'Services',       href: '/services'        },
+  { label: 'Destinations',   href: '/destinations'    },
+  { label: 'Packages',       href: '/packages'        },
+  { label: 'Plan Your Trip', href: '/plan-your-trip'  },
+  { label: 'Gallery',        href: '/gallery'         },
+  { label: 'Travel Guide',   href: '/travel-guide'    },
+  { label: 'Reviews',        href: '/reviews'         },
+  { label: 'FAQ',            href: '/faq'             },
+  { label: 'Contact Us',     href: '/contact'         },
 ];
 
 export default function Footer() {

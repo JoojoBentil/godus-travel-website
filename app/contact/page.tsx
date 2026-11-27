@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Phone, Mail, MapPin, MessageCircle, Clock, ExternalLink } from 'lucide-react';
 import ContactForm from '@/components/ContactForm';
 import WhatsAppButton from '@/components/WhatsAppButton';
@@ -27,15 +28,21 @@ export default function ContactPage() {
       {/* â”€â”€ Hero â”€â”€ */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600&q=80" alt="Contact us" fill className="object-cover" priority sizes="100vw" />
+          <Image src="/images/gallery/image6_polished_with_watermark.png" alt="Contact Godus Travel And Tour" fill className="object-cover object-top" priority sizes="100vw" />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900/85 to-[#13B9D5]/50" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <p className="text-[#F5D51B] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Get In Touch</p>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 sm:mb-5 leading-tight">Contact Us</h1>
-          <p className="text-white/85 text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto">
+          <p className="text-white/85 text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto mb-7">
             Ready to start planning? Have a question? Reach Godus Travel And Tour through any of the channels below.
           </p>
+          <Link
+            href="/plan-your-trip"
+            className="inline-flex items-center gap-2 bg-[#F5D51B] hover:bg-yellow-400 text-gray-900 font-bold px-7 py-3.5 rounded-full text-sm sm:text-base transition-all shadow-xl"
+          >
+            ✈️ Plan Your Trip — Free Quote
+          </Link>
         </div>
       </section>
 
@@ -190,4 +197,5 @@ export default function ContactPage() {
     </>
   );
 }
+
 
