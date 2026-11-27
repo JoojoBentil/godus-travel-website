@@ -82,7 +82,7 @@ export default function HomePage() {
                 <Image
                   src="/images/gallery/image3_polished_with_watermark.png"
                   alt="Godus Travel And Tour"
-                  fill className="object-cover"
+                  fill className="object-cover object-top"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#64218F]/30 to-transparent" />
@@ -219,7 +219,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-2 sm:gap-3">
             {photoStrip.map(({ src, alt }, i) => (
               <div key={i} className="relative rounded-xl sm:rounded-2xl overflow-hidden img-zoom h-36 sm:h-48 md:h-52">
-                <Image src={src} alt={alt} fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                <Image src={src} alt={alt} fill className="object-cover object-top" sizes="(max-width: 768px) 50vw, 25vw" />
               </div>
             ))}
           </div>

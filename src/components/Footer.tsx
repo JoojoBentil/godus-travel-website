@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import Image from 'next/image';
 import {
   Phone,
@@ -46,7 +46,7 @@ export default function Footer() {
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
               Your trusted travel partner in Ghana. We craft unforgettable
-              journeys — from the vibrant landscapes of West Africa to the
+              journeys â€” from the vibrant landscapes of West Africa to the
               world's most iconic destinations.
             </p>
             <p className="text-[#F5D51B] text-sm font-semibold italic">
@@ -149,7 +149,7 @@ export default function Footer() {
               <li>
                 <div className="flex items-start gap-3 text-gray-400 text-sm">
                   <Globe size={15} className="text-[#13B9D5] mt-0.5 flex-shrink-0" />
-                  <span>Kenyasi Bosore, Brong-Ahafo, Ghana</span>
+                  <span>Kenyasi Bosore, Ashanti, Ghana</span>
                 </div>
               </li>
             </ul>
@@ -171,3 +171,4 @@ export default function Footer() {
     </footer>
   );
 }
+

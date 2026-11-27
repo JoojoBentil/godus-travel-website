@@ -87,7 +87,7 @@ export default function AboutPage() {
                 { src: '/images/gallery/image7_polished_with_watermark.png', alt: 'Godus Travel And Tour', offset: true  },
               ].map(({ src, alt, offset }) => (
                 <div key={src} className={`relative h-40 sm:h-52 md:h-56 rounded-xl sm:rounded-2xl overflow-hidden shadow-lg ${offset ? 'mt-5 sm:mt-8' : ''}`}>
-                  <Image src={src} alt={alt} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
+                  <Image src={src} alt={alt} fill className="object-cover object-top" sizes="(max-width: 1024px) 50vw, 25vw" />
                 </div>
               ))}
             </div>
@@ -163,7 +163,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             <div className="relative order-2 lg:order-1">
               <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden shadow-2xl">
-                <Image src="/images/gallery/image8_polished_with_watermark.png" alt="Godus Travel And Tour team" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+                <Image src="/images/gallery/image8_polished_with_watermark.png" alt="Godus Travel And Tour team" fill className="object-cover object-top" sizes="(max-width: 1024px) 100vw, 50vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#13B9D5]/30 to-transparent" />
               </div>
             </div>

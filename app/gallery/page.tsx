@@ -24,9 +24,9 @@ export default function GalleryPage() {
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=1600&q=80"
-            alt="Travel gallery"
-            fill className="object-cover" priority sizes="100vw"
+            src="/images/gallery/image_polished_with_watermark.png"
+            alt="Godus Travel And Tour Gallery"
+            fill className="object-cover object-top" priority sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900/80 to-[#13B9D5]/50" />
         </div>

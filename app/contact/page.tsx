@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Phone, Mail, MapPin, MessageCircle, Clock, ExternalLink } from 'lucide-react';
 import ContactForm from '@/components/ContactForm';
@@ -24,7 +24,7 @@ const contactInfo = [
 export default function ContactPage() {
   return (
     <>
-      {/* ── Hero ── */}
+      {/* â”€â”€ Hero â”€â”€ */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600&q=80" alt="Contact us" fill className="object-cover" priority sizes="100vw" />
@@ -39,7 +39,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ── WhatsApp bar ── */}
+      {/* â”€â”€ WhatsApp bar â”€â”€ */}
       <div className="bg-[#25D366] py-4 sm:py-5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-center sm:text-left">
           <div className="text-white">
@@ -56,7 +56,7 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {/* ── Contact cards ── */}
+      {/* â”€â”€ Contact cards â”€â”€ */}
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-10">
@@ -86,12 +86,12 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ── Sidebar + Form ── */}
+      {/* â”€â”€ Sidebar + Form â”€â”€ */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10">
 
-            {/* Sidebar — rendered after form on mobile, before on desktop */}
+            {/* Sidebar â€” rendered after form on mobile, before on desktop */}
             <div className="lg:col-span-2 space-y-5 order-2 lg:order-1">
 
               {/* Business Hours */}
@@ -104,8 +104,8 @@ export default function ContactPage() {
                 </div>
                 <div className="space-y-2">
                   {[
-                    { days: 'Monday – Friday', hours: '8:00 AM – 6:00 PM' },
-                    { days: 'Saturday',         hours: '9:00 AM – 4:00 PM' },
+                    { days: 'Monday â€“ Friday', hours: '8:00 AM â€“ 6:00 PM' },
+                    { days: 'Saturday',         hours: '9:00 AM â€“ 4:00 PM' },
                     { days: 'Sunday',            hours: 'WhatsApp only'     },
                   ].map(({ days, hours }) => (
                     <div key={days} className="flex justify-between text-xs sm:text-sm">
@@ -115,7 +115,7 @@ export default function ContactPage() {
                   ))}
                 </div>
                 <p className="text-xs text-gray-500 bg-[#13B9D5]/5 rounded-xl px-3 py-2 mt-4">
-                  ✏️ Update these hours once confirmed.
+                  âœï¸ Update these hours once confirmed.
                 </p>
               </div>
 
@@ -139,7 +139,7 @@ export default function ContactPage() {
                 <address className="not-italic text-xs sm:text-sm text-gray-600 leading-relaxed space-y-1">
                   <p className="font-semibold text-gray-900">Godus Travel And Tour</p>
                   <p>Kenyasi Bosore</p>
-                  <p>Brong-Ahafo Region, Ghana</p>
+                  <p>Ashanti Region, Ghana</p>
                   <p className="text-xs text-gray-400 mt-1">GPS: 287-7460</p>
                 </address>
                 <a
@@ -168,7 +168,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ── Map ── */}
+      {/* â”€â”€ Map â”€â”€ */}
       <section className="py-8 sm:py-10 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-5 text-center">Find Us on the Map</h2>
@@ -179,14 +179,15 @@ export default function ContactPage() {
               style={{ border: 0 }}
               allowFullScreen loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Godus Travel And Tour location — Kenyasi Bosore, Ghana"
+              title="Godus Travel And Tour location â€” Kenyasi Bosore, Ghana"
             />
           </div>
           <p className="text-center text-xs text-gray-400 mt-2">
-            Kenyasi Bosore, Brong-Ahafo Region, Ghana &bull; GPS: 287-7460
+            Kenyasi Bosore, Ashanti Region, Ghana &bull; GPS: 287-7460
           </p>
         </div>
       </section>
     </>
   );
 }
+
