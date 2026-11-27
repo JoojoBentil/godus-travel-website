@@ -38,7 +38,7 @@ export default function AboutPage() {
       {/* ── Hero ── */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="https://images.unsplash.com/photo-1529963183134-61a90db47eaf?w=1600&q=80" alt="About Godus Travel" fill className="object-cover" priority sizes="100vw" />
+          <Image src="/images/gallery/image5_polished_with_watermark.png" alt="About Godus Travel And Tour" fill className="object-cover" priority sizes="100vw" />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900/80 to-[#64218F]/60" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
@@ -81,12 +81,12 @@ export default function AboutPage() {
             {/* 2×2 photo grid */}
             <div className="grid grid-cols-2 gap-3 sm:gap-4 mt-6 lg:mt-0">
               {[
-                { src: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80', alt: 'Mountain adventure', offset: false },
-                { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80', alt: 'Tropical beach',     offset: true  },
-                { src: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80', alt: 'Dubai skyline',      offset: false },
-                { src: 'https://images.unsplash.com/photo-1529963183134-61a90db47eaf?w=600&q=80', alt: 'Cape Coast Ghana',   offset: true  },
+                { src: '/images/gallery/image_polished_with_watermark.png',  alt: 'Godus Travel And Tour', offset: false },
+                { src: '/images/gallery/image2_polished_with_watermark.png', alt: 'Godus Travel And Tour', offset: true  },
+                { src: '/images/gallery/image6_polished_with_watermark.png', alt: 'Godus Travel And Tour', offset: false },
+                { src: '/images/gallery/image7_polished_with_watermark.png', alt: 'Godus Travel And Tour', offset: true  },
               ].map(({ src, alt, offset }) => (
-                <div key={alt} className={`relative h-40 sm:h-52 md:h-56 rounded-xl sm:rounded-2xl overflow-hidden shadow-lg ${offset ? 'mt-5 sm:mt-8' : ''}`}>
+                <div key={src} className={`relative h-40 sm:h-52 md:h-56 rounded-xl sm:rounded-2xl overflow-hidden shadow-lg ${offset ? 'mt-5 sm:mt-8' : ''}`}>
                   <Image src={src} alt={alt} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
                 </div>
               ))}
@@ -163,7 +163,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             <div className="relative order-2 lg:order-1">
               <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden shadow-2xl">
-                <Image src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80" alt="Happy travellers on a guided tour" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+                <Image src="/images/gallery/image8_polished_with_watermark.png" alt="Godus Travel And Tour team" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#13B9D5]/30 to-transparent" />
               </div>
             </div>

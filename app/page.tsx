@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
-  Globe, MapPin, Shield, Clock, Users,
+  Globe, Shield, Clock, Users,
   Star, ArrowRight, MessageCircle, CheckCircle, HelpCircle,
 } from 'lucide-react';
 import Hero from '@/components/Hero';
@@ -25,19 +25,19 @@ export const metadata: Metadata = {
 };
 
 const whyChooseUs = [
-  { icon: Shield,         title: 'Trusted & Reliable',    description: 'We handle every detail of your journey with care and professionalism, so you can travel with complete peace of mind.' },
-  { icon: Globe,          title: 'Global Destinations',   description: 'From Ghana\u2019s beautiful landscapes to world-famous international destinations \u2014 we open the door to anywhere.' },
-  { icon: Users,          title: 'Personalised Service',  description: 'Every trip is tailored to your interests, budget, and travel style. We listen before we plan.' },
-  { icon: Clock,          title: 'Seamless Planning',     description: 'Flights, hotels, transfers, guided tours, and visas \u2014 we coordinate everything so your journey is effortless.' },
-  { icon: Star,           title: 'Memorable Experiences', description: 'We focus on creating experiences that go beyond sightseeing \u2014 authentic, meaningful, and unforgettable.' },
-  { icon: MessageCircle,  title: 'WhatsApp Booking',      description: 'Book, enquire, and plan your entire trip through a simple WhatsApp conversation \u2014 fast, easy, and direct.' },
+  { icon: Shield,        title: 'Trusted & Reliable',    description: 'We handle every detail of your journey with care and professionalism, so you can travel with complete peace of mind.' },
+  { icon: Globe,         title: 'Global Destinations',   description: 'From Ghana\u2019s beautiful landscapes to world-famous international destinations \u2014 we open the door to anywhere.' },
+  { icon: Users,         title: 'Personalised Service',  description: 'Every trip is tailored to your interests, budget, and travel style. We listen before we plan.' },
+  { icon: Clock,         title: 'Seamless Planning',     description: 'Flights, hotels, transfers, guided tours, and visas \u2014 we coordinate everything so your journey is effortless.' },
+  { icon: Star,          title: 'Memorable Experiences', description: 'We focus on creating experiences that go beyond sightseeing \u2014 authentic, meaningful, and unforgettable.' },
+  { icon: MessageCircle, title: 'WhatsApp Booking',      description: 'Book, enquire, and plan your entire trip through a simple WhatsApp conversation \u2014 fast, easy, and direct.' },
 ];
 
 const photoStrip = [
-  { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80', alt: 'Tropical beach' },
-  { src: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80', alt: 'Dubai skyline' },
-  { src: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=600&q=80', alt: 'African safari' },
-  { src: 'https://images.unsplash.com/photo-1534430480872-3498386e7856?w=600&q=80', alt: 'Istanbul bazaar' },
+  { src: '/images/gallery/image2_polished_with_watermark.png', alt: 'Godus Travel And Tour experience' },
+  { src: '/images/gallery/image4_polished_with_watermark.png', alt: 'Godus Travel And Tour destination' },
+  { src: '/images/gallery/image6_polished_with_watermark.png', alt: 'Godus Travel And Tour travel highlight' },
+  { src: '/images/gallery/image8_polished_with_watermark.png', alt: 'Godus Travel And Tour tour' },
 ];
 
 export default function HomePage() {
@@ -53,11 +53,8 @@ export default function HomePage() {
       <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
             <div>
-              <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">
-                About Godus Travel
-              </p>
+              <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">About Godus Travel</p>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 leading-tight">
                 Your Premier Travel Partner
                 <span className="block text-[#13B9D5]">in Ghana</span>
@@ -80,18 +77,16 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Image + badge */}
             <div className="relative mt-4 lg:mt-0">
               <div className="relative h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-2xl">
                 <Image
-                  src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
-                  alt="Beautiful travel destination"
+                  src="/images/gallery/image3_polished_with_watermark.png"
+                  alt="Godus Travel And Tour"
                   fill className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#64218F]/30 to-transparent" />
               </div>
-              {/* Floating badge — repositioned for mobile */}
               <div className="absolute -bottom-4 left-4 sm:-bottom-5 sm:-left-5 bg-white rounded-2xl shadow-xl p-3 sm:p-4 flex items-center gap-2 sm:gap-3">
                 <div className="bg-[#13B9D5]/10 rounded-xl p-2">
                   <Globe size={18} className="text-[#13B9D5]" />
@@ -139,13 +134,11 @@ export default function HomePage() {
               From the vibrant cities of West Africa to iconic international landmarks — your next adventure is waiting.
             </p>
           </div>
-
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             {featuredDestinations.map((d) => (
               <DestinationCard key={d.id} destination={d} />
             ))}
           </div>
-
           {popularDestinations.length > 0 && (
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 mt-4 sm:mt-6">
               {popularDestinations.map((d) => (
@@ -153,7 +146,6 @@ export default function HomePage() {
               ))}
             </div>
           )}
-
           <div className="text-center mt-8 sm:mt-10">
             <Link href="/destinations" className="inline-flex items-center gap-2 btn-primary px-7 py-3 rounded-full font-semibold text-sm">
               See All Destinations <ArrowRight size={15} />
@@ -191,45 +183,27 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
-              <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">
-                Quick Answers
-              </p>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-4 leading-tight">
-                Common Questions
-              </h2>
+              <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Quick Answers</p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-4 leading-tight">Common Questions</h2>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
-                From booking and visa processing to car importation and real estate — find quick
-                answers to our most frequently asked questions.
+                From booking and visa processing to car importation and real estate — find quick answers to our most frequently asked questions.
               </p>
-              <Link
-                href="/faq"
-                className="btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm"
-              >
-                <HelpCircle size={16} />
-                View All FAQs
-                <ArrowRight size={15} />
+              <Link href="/faq" className="btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm">
+                <HelpCircle size={16} /> View All FAQs <ArrowRight size={15} />
               </Link>
             </div>
-
-            {/* 4 preview questions */}
             <div className="space-y-3">
-              {faqCategories
-                .flatMap((c) => c.items)
-                .slice(0, 4)
-                .map((item) => (
-                  <Link
-                    key={item.question}
-                    href="/faq"
-                    className="flex items-start gap-3 bg-gray-50 hover:bg-[#13B9D5]/5 border border-gray-100 hover:border-[#13B9D5]/20 rounded-xl p-4 transition-all group"
-                  >
-                    <div className="bg-[#13B9D5]/10 rounded-lg p-1.5 flex-shrink-0 mt-0.5">
-                      <HelpCircle size={13} className="text-[#13B9D5]" />
-                    </div>
-                    <span className="text-gray-700 group-hover:text-[#13B9D5] text-sm font-medium leading-snug transition-colors">
-                      {item.question}
-                    </span>
-                  </Link>
-                ))}
+              {faqCategories.flatMap((c) => c.items).slice(0, 4).map((item) => (
+                <Link key={item.question} href="/faq"
+                  className="flex items-start gap-3 bg-gray-50 hover:bg-[#13B9D5]/5 border border-gray-100 hover:border-[#13B9D5]/20 rounded-xl p-4 transition-all group">
+                  <div className="bg-[#13B9D5]/10 rounded-lg p-1.5 flex-shrink-0 mt-0.5">
+                    <HelpCircle size={13} className="text-[#13B9D5]" />
+                  </div>
+                  <span className="text-gray-700 group-hover:text-[#13B9D5] text-sm font-medium leading-snug transition-colors">
+                    {item.question}
+                  </span>
+                </Link>
+              ))}
             </div>
           </div>
         </div>
@@ -261,8 +235,8 @@ export default function HomePage() {
       <section className="relative py-16 sm:py-24 overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80"
-            alt="Travel adventure call to action"
+            src="/images/gallery/image7_polished_with_watermark.png"
+            alt="Godus Travel And Tour — book your journey"
             fill className="object-cover" sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#13B9D5]/90 to-[#64218F]/80" />
@@ -275,17 +249,12 @@ export default function HomePage() {
             Contact Godus Travel And Tour on WhatsApp today. Tell us your dream destination and we'll handle everything from there.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
-            <a
-              href={getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE)}
-              target="_blank" rel="noopener noreferrer"
-              className="btn-whatsapp w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full font-bold text-base shadow-xl"
-            >
+            <a href={getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer"
+              className="btn-whatsapp w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full font-bold text-base shadow-xl">
               <MessageCircle size={20} /> Book Now on WhatsApp
             </a>
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white px-7 py-4 rounded-full font-semibold text-base transition-all"
-            >
+            <Link href="/contact"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white px-7 py-4 rounded-full font-semibold text-base transition-all">
               Get In Touch
             </Link>
           </div>

@@ -194,6 +194,18 @@ export default function ServicesPage() {
             ))}
           </div>
 
+          {/* Documents collage image */}
+          <div className="mt-10 rounded-2xl overflow-hidden shadow-xl border border-gray-100">
+            <Image
+              src="/images/gallery/travel_documents_grid_collage.png"
+              alt="Godus Travel And Tour — travel documents and services collage"
+              width={1200}
+              height={600}
+              className="w-full object-cover"
+              sizes="(max-width: 768px) 100vw, 1200px"
+            />
+          </div>
+
           <div className="mt-10 bg-gradient-to-r from-[#13B9D5]/10 to-[#64218F]/10 rounded-2xl p-6 sm:p-8 border border-[#13B9D5]/20 text-center">
             <p className="text-gray-700 text-sm sm:text-base mb-4 max-w-xl mx-auto">
               Not sure which document you need? Contact us on WhatsApp and we will guide you through the right process for your situation.
