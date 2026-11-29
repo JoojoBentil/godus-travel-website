@@ -49,9 +49,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              Your trusted travel partner in Ghana. We craft unforgettable
-              journeys â€” from the vibrant landscapes of West Africa to the
-              world's most iconic destinations.
+              Your trusted travel partner in Ghana. We craft unforgettable journeys — from the vibrant landscapes of West Africa to the world&apos;s most iconic destinations.
             </p>
             <p className="text-[#F5D51B] text-sm font-semibold italic">
               "Your Journey Begins Here"
@@ -175,6 +173,7 @@ export default function Footer() {
     </footer>
   );
 }
+
 
 
 
