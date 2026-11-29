@@ -133,11 +133,11 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:rukiyaadam31@gmail.com"
+                  href="mailto:godustravelandtouragency848@gmail.com"
                   className="flex items-start gap-3 text-gray-400 text-sm hover:text-[#13B9D5] transition-colors"
                 >
                   <Mail size={15} className="text-[#13B9D5] mt-0.5 flex-shrink-0" />
-                  <span>rukiyaadam31@gmail.com</span>
+                  <span>godustravelandtouragency848@gmail.com</span>
                 </a>
               </li>
               <li>
@@ -175,4 +175,5 @@ export default function Footer() {
     </footer>
   );
 }
+
 

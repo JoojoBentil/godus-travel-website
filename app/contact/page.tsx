@@ -8,7 +8,7 @@ import { getWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Godus Travel And Tour in Kenyasi Bosore, Ghana. Call +233 247 301 062, WhatsApp +233 59 325 3001, or email rukiyaadam31@gmail.com.',
+  description: 'Contact Godus Travel And Tour in Kenyasi Bosore, Ghana. Call +233 247 301 062, WhatsApp +233 59 325 3001, or email godustravelandtouragency848@gmail.com.',
   openGraph: {
     title: 'Contact Us | Godus Travel And Tour',
     description: 'Get in touch with Godus Travel And Tour. Phone, WhatsApp, email, and location details.',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const contactInfo = [
   { icon: Phone,         label: 'Phone',     value: '+233 247 301 062',      href: 'tel:+233247301062',                       color: 'bg-[#13B9D5]/10 text-[#13B9D5]', description: 'Call us directly',         external: false },
   { icon: MessageCircle, label: 'WhatsApp',  value: '+233 59 325 3001',      href: getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE),  color: 'bg-[#25D366]/10 text-[#25D366]', description: 'Primary booking channel',  external: true  },
-  { icon: Mail,          label: 'Email',     value: 'rukiyaadam31@gmail.com',href: 'mailto:rukiyaadam31@gmail.com',           color: 'bg-[#64218F]/10 text-[#64218F]', description: 'Send us an email',         external: false },
+  { icon: Mail,          label: 'Email',     value: 'godustravelandtouragency848@gmail.com',href: 'mailto:godustravelandtouragency848@gmail.com',           color: 'bg-[#64218F]/10 text-[#64218F]', description: 'Send us an email',         external: false },
   { icon: MapPin,        label: 'Location',  value: 'Kenyasi Bosore, Ghana', href: 'https://maps.google.com/?q=Kenyasi+Bosore+Ghana', color: 'bg-[#F5D51B]/20 text-[#b89900]', description: 'GPS: 287-7460', external: true },
 ];
 
@@ -197,5 +197,6 @@ export default function ContactPage() {
     </>
   );
 }
+
 
 
