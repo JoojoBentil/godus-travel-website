@@ -25,7 +25,7 @@ const contactInfo = [
 export default function ContactPage() {
   return (
     <>
-      {/* â”€â”€ Hero â”€â”€ */}
+      {/* ”€”€ Hero ”€”€ */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/gallery/image6_polished_with_watermark.png" alt="Contact Godus Travel And Tour" fill className="object-cover object-top" priority sizes="100vw" />
@@ -46,7 +46,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* â”€â”€ WhatsApp bar â”€â”€ */}
+      {/* ”€”€ WhatsApp bar ”€”€ */}
       <div className="bg-[#25D366] py-4 sm:py-5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-center sm:text-left">
           <div className="text-white">
@@ -63,7 +63,7 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {/* â”€â”€ Contact cards â”€â”€ */}
+      {/* ”€”€ Contact cards ”€”€ */}
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-10">
@@ -93,12 +93,12 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* â”€â”€ Sidebar + Form â”€â”€ */}
+      {/* ”€”€ Sidebar + Form ”€”€ */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10">
 
-            {/* Sidebar â€” rendered after form on mobile, before on desktop */}
+            {/* Sidebar €” rendered after form on mobile, before on desktop */}
             <div className="lg:col-span-2 space-y-5 order-2 lg:order-1">
 
               {/* Business Hours */}
@@ -111,8 +111,8 @@ export default function ContactPage() {
                 </div>
                 <div className="space-y-2">
                   {[
-                    { days: 'Monday â€“ Friday', hours: '8:00 AM â€“ 6:00 PM' },
-                    { days: 'Saturday',         hours: '9:00 AM â€“ 4:00 PM' },
+                    { days: 'Monday €“ Friday', hours: '8:00 AM €“ 6:00 PM' },
+                    { days: 'Saturday',         hours: '9:00 AM €“ 4:00 PM' },
                     { days: 'Sunday',            hours: 'WhatsApp only'     },
                   ].map(({ days, hours }) => (
                     <div key={days} className="flex justify-between text-xs sm:text-sm">
@@ -122,7 +122,7 @@ export default function ContactPage() {
                   ))}
                 </div>
                 <p className="text-xs text-gray-500 bg-[#13B9D5]/5 rounded-xl px-3 py-2 mt-4">
-                  âœï¸ Update these hours once confirmed.
+                  œï¸ Update these hours once confirmed.
                 </p>
               </div>
 
@@ -175,7 +175,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* â”€â”€ Map â”€â”€ */}
+      {/* ”€”€ Map ”€”€ */}
       <section className="py-8 sm:py-10 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-5 text-center">Find Us on the Map</h2>
@@ -186,7 +186,7 @@ export default function ContactPage() {
               style={{ border: 0 }}
               allowFullScreen loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Godus Travel And Tour location â€” Kenyasi Bosore, Ghana"
+              title="Godus Travel And Tour location €” Kenyasi Bosore, Ghana"
             />
           </div>
           <p className="text-center text-xs text-gray-400 mt-2">
@@ -197,6 +197,7 @@ export default function ContactPage() {
     </>
   );
 }
+
 
 
 

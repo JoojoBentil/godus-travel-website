@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s | Godus Travel And Tour',
   },
   description:
-    'Godus Travel And Tour â€” a premier travel agency based in Kenyasi Bosore, Ashanti Region, Ghana. International tour packages, visa processing, real estate, car services, and local tours. Book via WhatsApp.',
+    'Godus Travel And Tour €” a premier travel agency based in Kenyasi Bosore, Ashanti Region, Ghana. International tour packages, visa processing, real estate, car services, and local tours. Book via WhatsApp.',
   keywords: [
     'travel agency Ghana',
     'tour packages Ghana',
@@ -104,4 +104,5 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     </html>
   );
 }
+
 
