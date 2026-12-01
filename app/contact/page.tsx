@@ -8,7 +8,8 @@ import { getWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Godus Travel And Tour in Kenyasi Bosore, Ghana. Call +233 247 301 062, WhatsApp +233 59 325 3001, or email godustravelandtouragency848@gmail.com.',
+  description:
+    'Contact Godus Travel And Tour in Kenyasi Bosore, Ghana. Call +233 247 301 062, WhatsApp +233 59 325 3001, or email godustravelandtouragency848@gmail.com.',
   openGraph: {
     title: 'Contact Us | Godus Travel And Tour',
     description: 'Get in touch with Godus Travel And Tour. Phone, WhatsApp, email, and location details.',
@@ -16,24 +17,70 @@ export const metadata: Metadata = {
 };
 
 const contactInfo = [
-  { icon: Phone,         label: 'Phone',     value: '+233 247 301 062',      href: 'tel:+233247301062',                       color: 'bg-[#13B9D5]/10 text-[#13B9D5]', description: 'Call us directly',         external: false },
-  { icon: MessageCircle, label: 'WhatsApp',  value: '+233 59 325 3001',      href: getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE),  color: 'bg-[#25D366]/10 text-[#25D366]', description: 'Primary booking channel',  external: true  },
-  { icon: Mail,          label: 'Email',     value: 'godustravelandtouragency848@gmail.com',href: 'mailto:godustravelandtouragency848@gmail.com',           color: 'bg-[#64218F]/10 text-[#64218F]', description: 'Send us an email',         external: false },
-  { icon: MapPin,        label: 'Location',  value: 'Kenyasi Bosore, Ghana', href: 'https://maps.google.com/?q=Kenyasi+Bosore+Ghana', color: 'bg-[#F5D51B]/20 text-[#b89900]', description: 'GPS: 287-7460', external: true },
+  {
+    icon: Phone,
+    label: 'Phone',
+    value: '+233 247 301 062',
+    href: 'tel:+233247301062',
+    color: 'bg-[#13B9D5]/10 text-[#13B9D5]',
+    description: 'Call us directly',
+    external: false,
+  },
+  {
+    icon: MessageCircle,
+    label: 'WhatsApp',
+    value: '+233 59 325 3001',
+    href: getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE),
+    color: 'bg-[#25D366]/10 text-[#25D366]',
+    description: 'Primary booking channel',
+    external: true,
+  },
+  {
+    icon: Mail,
+    label: 'Email',
+    value: 'godustravelandtouragency848@gmail.com',
+    href: 'mailto:godustravelandtouragency848@gmail.com',
+    color: 'bg-[#64218F]/10 text-[#64218F]',
+    description: 'Send us an email',
+    external: false,
+  },
+  {
+    icon: MapPin,
+    label: 'Location',
+    value: 'Kenyasi Bosore, Ghana',
+    href: 'https://maps.google.com/?q=Kenyasi+Bosore+Ghana',
+    color: 'bg-[#F5D51B]/20 text-[#b89900]',
+    description: 'GPS: 287-7460',
+    external: true,
+  },
+];
+
+const businessHours = [
+  { days: 'Monday - Friday', hours: '8:00 AM - 6:00 PM' },
+  { days: 'Saturday',        hours: '9:00 AM - 4:00 PM' },
+  { days: 'Sunday',          hours: 'WhatsApp only'      },
 ];
 
 export default function ContactPage() {
   return (
     <>
-      {/* ”€”€ Hero ”€”€ */}
+      {/* Hero */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="/images/gallery/image6_polished_with_watermark.png" alt="Contact Godus Travel And Tour" fill className="object-cover object-top" priority sizes="100vw" />
+          <Image
+            src="/images/gallery/image6_polished_with_watermark.png"
+            alt="Contact Godus Travel And Tour"
+            fill className="object-cover object-top" priority sizes="100vw"
+          />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900/85 to-[#13B9D5]/50" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-[#F5D51B] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Get In Touch</p>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 sm:mb-5 leading-tight">Contact Us</h1>
+          <p className="text-[#F5D51B] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">
+            Get In Touch
+          </p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 sm:mb-5 leading-tight">
+            Contact Us
+          </h1>
           <p className="text-white/85 text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto mb-7">
             Ready to start planning? Have a question? Reach Godus Travel And Tour through any of the channels below.
           </p>
@@ -41,12 +88,12 @@ export default function ContactPage() {
             href="/plan-your-trip"
             className="inline-flex items-center gap-2 bg-[#F5D51B] hover:bg-yellow-400 text-gray-900 font-bold px-7 py-3.5 rounded-full text-sm sm:text-base transition-all shadow-xl"
           >
-            ✈️ Plan Your Trip — Free Quote
+            Plan Your Trip - Free Quote
           </Link>
         </div>
       </section>
 
-      {/* ”€”€ WhatsApp bar ”€”€ */}
+      {/* WhatsApp bar */}
       <div className="bg-[#25D366] py-4 sm:py-5">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-center sm:text-left">
           <div className="text-white">
@@ -63,12 +110,16 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {/* ”€”€ Contact cards ”€”€ */}
+      {/* Contact cards */}
       <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-10">
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-900 section-heading mb-3">Ways to Reach Us</h2>
-            <p className="text-gray-500 text-xs sm:text-sm max-w-lg mx-auto mt-4">Choose the contact method that works best for you.</p>
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-900 section-heading mb-3">
+              Ways to Reach Us
+            </h2>
+            <p className="text-gray-500 text-xs sm:text-sm max-w-lg mx-auto mt-4">
+              Choose the contact method that works best for you.
+            </p>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
             {contactInfo.map((item) => (
@@ -93,12 +144,12 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ”€”€ Sidebar + Form ”€”€ */}
+      {/* Sidebar + Form */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10">
 
-            {/* Sidebar €” rendered after form on mobile, before on desktop */}
+            {/* Sidebar */}
             <div className="lg:col-span-2 space-y-5 order-2 lg:order-1">
 
               {/* Business Hours */}
@@ -110,20 +161,13 @@ export default function ContactPage() {
                   <h3 className="font-bold text-gray-900 text-sm sm:text-base">Business Hours</h3>
                 </div>
                 <div className="space-y-2">
-                  {[
-                    { days: 'Monday €“ Friday', hours: '8:00 AM €“ 6:00 PM' },
-                    { days: 'Saturday',         hours: '9:00 AM €“ 4:00 PM' },
-                    { days: 'Sunday',            hours: 'WhatsApp only'     },
-                  ].map(({ days, hours }) => (
+                  {businessHours.map(({ days, hours }) => (
                     <div key={days} className="flex justify-between text-xs sm:text-sm">
                       <span className="text-gray-600">{days}</span>
                       <span className="text-gray-900 font-medium">{hours}</span>
                     </div>
                   ))}
                 </div>
-                <p className="text-xs text-gray-500 bg-[#13B9D5]/5 rounded-xl px-3 py-2 mt-4">
-                  œï¸ Update these hours once confirmed.
-                </p>
               </div>
 
               {/* Quick WhatsApp */}
@@ -132,7 +176,12 @@ export default function ContactPage() {
                 <p className="text-gray-600 text-xs sm:text-sm mb-4 leading-relaxed">
                   The fastest way to reach us is on WhatsApp. We respond promptly to all messages.
                 </p>
-                <WhatsAppButton message={DEFAULT_WHATSAPP_MESSAGE} label="Chat on WhatsApp" size="md" className="w-full justify-center rounded-xl" />
+                <WhatsAppButton
+                  message={DEFAULT_WHATSAPP_MESSAGE}
+                  label="Chat on WhatsApp"
+                  size="md"
+                  className="w-full justify-center rounded-xl"
+                />
               </div>
 
               {/* Address */}
@@ -175,10 +224,12 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ”€”€ Map ”€”€ */}
+      {/* Map */}
       <section className="py-8 sm:py-10 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-5 text-center">Find Us on the Map</h2>
+          <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-5 text-center">
+            Find Us on the Map
+          </h2>
           <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-200 h-56 sm:h-72">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127400.11220437!2d-2.2767!3d7.1900!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb95c76b3bef9b%3A0xa2e1cf52f27c7cae!2sKenyasi%2C%20Ghana!5e0!3m2!1sen!2sgh!4v1700000000000"
@@ -186,7 +237,7 @@ export default function ContactPage() {
               style={{ border: 0 }}
               allowFullScreen loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Godus Travel And Tour location €” Kenyasi Bosore, Ghana"
+              title="Godus Travel And Tour - Kenyasi Bosore, Ghana"
             />
           </div>
           <p className="text-center text-xs text-gray-400 mt-2">
@@ -197,7 +248,3 @@ export default function ContactPage() {
     </>
   );
 }
-
-
-
-

@@ -70,11 +70,6 @@ export default function AboutPage() {
               <p className="text-gray-600 leading-relaxed mb-6 sm:mb-8 text-sm sm:text-base">
                 We specialise in both international tour packages and local tours within Ghana, offering carefully curated itineraries that balance comfort, culture, adventure, and value.
               </p>
-              <div className="bg-[#13B9D5]/5 border border-[#13B9D5]/20 rounded-xl p-4 mb-5 sm:mb-6">
-                <p className="text-xs sm:text-sm text-[#0a8fa6] font-medium">
-                  📝 <strong>Update note:</strong> Replace this section with your company's full history and founding story once available.
-                </p>
-              </div>
               <WhatsAppButton message={DEFAULT_WHATSAPP_MESSAGE} label="Talk to Us on WhatsApp" size="md" className="rounded-xl" />
             </div>
 
@@ -109,11 +104,8 @@ export default function AboutPage() {
                 <Target size={24} className="text-[#13B9D5]" />
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3">Our Mission</h3>
-              <p className="text-gray-600 leading-relaxed mb-4 text-sm sm:text-base">
+              <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
                 To provide exceptional, personalised travel experiences that connect Ghanaians with the beauty of their own country and the wider world — with professionalism, care, and a genuine love of travel.
-              </p>
-              <p className="text-xs text-[#0a8fa6] bg-[#13B9D5]/5 rounded-lg px-3 py-2 border border-[#13B9D5]/15">
-                ✏️ Update with your official mission statement.
               </p>
             </div>
             {/* Vision */}
@@ -122,11 +114,8 @@ export default function AboutPage() {
                 <Eye size={24} className="text-[#64218F]" />
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3">Our Vision</h3>
-              <p className="text-gray-600 leading-relaxed mb-4 text-sm sm:text-base">
+              <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
                 To become Ghana's most trusted and celebrated travel agency — known for transforming travel aspirations into reality and inspiring a generation of confident, curious Ghanaian travellers.
-              </p>
-              <p className="text-xs text-[#64218F]/80 bg-[#64218F]/5 rounded-lg px-3 py-2 border border-[#64218F]/15">
-                ✏️ Update with your official vision statement.
               </p>
             </div>
           </div>

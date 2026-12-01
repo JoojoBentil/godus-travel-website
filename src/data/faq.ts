@@ -10,10 +10,6 @@ export interface FaqCategory {
   items: FaqItem[];
 }
 
-/**
- * FAQ data €” add, remove or edit questions here as needed.
- * Keep answers honest and direct. Avoid promising specific outcomes.
- */
 export const faqCategories: FaqCategory[] = [
   {
     id: 'booking',
@@ -28,7 +24,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Do I need to pay a deposit to confirm my booking?',
         answer:
-          'Yes, a deposit is typically required to secure your booking. The exact amount depends on the service €” contact us on WhatsApp for details specific to your trip.',
+          'Yes, a deposit is typically required to secure your booking. The exact amount depends on the service - contact us on WhatsApp for details specific to your trip.',
       },
       {
         question: 'What payment methods do you accept?',
@@ -38,12 +34,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Can I book for a group?',
         answer:
-          'Absolutely. We handle group travel of all sizes €” family trips, corporate travel, school excursions, and large group tours. Message us on WhatsApp with your group size and we will prepare a tailored package.',
+          'Absolutely. We handle group travel of all sizes - family trips, corporate travel, school excursions, and large group tours. Message us on WhatsApp with your group size and we will prepare a tailored package.',
       },
       {
         question: 'How far in advance should I book?',
         answer:
-          'We recommend booking at least 4€“6 weeks before your travel date for international trips, especially if a visa is required. For popular destinations during peak seasons, booking 2€“3 months ahead is advisable. We can sometimes accommodate last-minute bookings, so it is always worth asking.',
+          'We recommend booking at least 4 to 6 weeks before your travel date for international trips, especially if a visa is required. For popular destinations during peak seasons, booking 2 to 3 months ahead is advisable. We can sometimes accommodate last-minute bookings, so it is always worth asking.',
       },
     ],
   },
@@ -60,12 +56,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'How long does visa processing take?',
         answer:
-          'Processing times vary by country and visa type. For example, Schengen visas can take 2€“4 weeks, while some UAE visas are processed within days. We will give you a realistic timeline when you contact us.',
+          'Processing times vary by country and visa type. For example, Schengen visas can take 2 to 4 weeks, while some UAE visas are processed within days. We will give you a realistic timeline when you contact us.',
       },
       {
         question: 'Is visa approval guaranteed?',
         answer:
-          'No. Visa approval is at the sole discretion of the embassy or consulate. We prepare your application to the highest standard to maximise your chances, but we cannot guarantee approval. Our service fee covers the preparation and submission €” it is not refunded if the visa is declined.',
+          'No. Visa approval is at the sole discretion of the embassy or consulate. We prepare your application to the highest standard to maximise your chances, but we cannot guarantee approval. Our service fee covers the preparation and submission - it is not refunded if the visa is declined.',
       },
       {
         question: 'What documents do I need for a visa application?',
@@ -92,12 +88,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Can you customise a trip to my specific requirements?',
         answer:
-          'Yes €” every trip we plan is personalised. Tell us your destination, budget, travel style, and any special requirements, and we will build an itinerary around you.',
+          'Yes - every trip we plan is personalised. Tell us your destination, budget, travel style, and any special requirements, and we will build an itinerary around you.',
       },
       {
         question: 'Do you offer honeymoon or couples packages?',
         answer:
-          'Yes. We can arrange romantic getaways to destinations like the Maldives, Dubai, Bali, and more €” including special touches like hotel upgrades and romantic dinners. Message us on WhatsApp to discuss.',
+          'Yes. We can arrange romantic getaways to destinations like the Maldives, Dubai, Bali, and more - including special touches like hotel upgrades and romantic dinners. Message us on WhatsApp to discuss.',
       },
       {
         question: 'Do your packages include travel insurance?',
@@ -119,7 +115,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'How do I rent or buy a house through Godus?',
         answer:
-          'Simply contact us on WhatsApp with your requirements €” location, budget, number of bedrooms, and any preferences. We will find suitable options and guide you through the process.',
+          'Simply contact us on WhatsApp with your requirements - location, budget, number of bedrooms, and any preferences. We will find suitable options and guide you through the process.',
       },
       {
         question: 'How does car importation work?',
@@ -129,7 +125,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Do you have cars available for sale right now?',
         answer:
-          'Yes, we have cars available. Contact us on WhatsApp and tell us your budget and vehicle preference €” make, model, fuel type, or any other requirements €” and we will show you what is available.',
+          'Yes, we have cars available. Contact us on WhatsApp and tell us your budget and vehicle preference - make, model, fuel type, or any other requirements - and we will show you what is available.',
       },
       {
         question: 'Can you help with land registration?',
@@ -146,12 +142,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Where is Godus Travel And Tour located?',
         answer:
-          'We are based in Kenyasi Bosore, Ashanti Region, Ghana. GPS address: 287-7460. You can also reach us remotely via WhatsApp €” most of our clients book entirely through WhatsApp without needing to visit the office.',
+          'We are based in Kenyasi Bosore, Ashanti Region, Ghana. GPS address: 287-7460. You can also reach us remotely via WhatsApp - most of our clients book entirely through WhatsApp without needing to visit the office.',
       },
       {
         question: 'What are your business hours?',
         answer:
-          'Monday to Friday: 8:00 AM €“ 6:00 PM. Saturday: 9:00 AM €“ 4:00 PM. Sunday: WhatsApp only. We aim to respond to all WhatsApp messages as quickly as possible, even outside business hours.',
+          'Monday to Friday: 8:00 AM - 6:00 PM. Saturday: 9:00 AM - 4:00 PM. Sunday: WhatsApp only. We aim to respond to all WhatsApp messages as quickly as possible, even outside business hours.',
       },
       {
         question: 'What if I have a problem during my trip?',
@@ -166,5 +162,3 @@ export const faqCategories: FaqCategory[] = [
     ],
   },
 ];
-
-
