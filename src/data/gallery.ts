@@ -64,6 +64,7 @@ export const galleryImages: GalleryImage[] = [
 export interface VideoItem {
   id: string;
   src: string;
+  youtubeId?: string;
   poster?: string;
   caption: string;
 }
@@ -72,36 +73,43 @@ export const galleryVideos: VideoItem[] = [
   {
     id: 'v1',
     src: '/videos/video_polished_with_watermark.mp4',
+    youtubeId: '4TduF_k4AM8',
     caption: 'Godus Travel And Tour',
   },
   {
     id: 'v2',
     src: '/videos/video2_polished_with_watermark.mp4',
+    youtubeId: 'Zx6_mK_WQhQ',
     caption: 'Travel Experience',
   },
   {
     id: 'v3',
     src: '/videos/video3_polished_with_watermark.mp4',
+    youtubeId: 'nzBc3z_8ysg',
     caption: 'Destinations',
   },
   {
     id: 'v4',
     src: '/videos/video4_polished_with_watermark.mp4',
+    youtubeId: 'pGq0cgCebW8',
     caption: 'Our Services',
   },
   {
     id: 'v5',
     src: '/videos/video5_polished_with_watermark.mp4',
+    youtubeId: 'tXactJZUPGw',
     caption: 'Your Journey Begins Here',
   },
   {
     id: 'v6',
     src: '/videos/video6_polished_with_watermark.mp4',
+    youtubeId: '23idl4vTiWg',
     caption: 'Godus Travel Experiences',
   },
   {
     id: 'v7',
     src: '/videos/video7_polished_with_watermark.mp4',
+    youtubeId: 'cjAkn4952Kc',
     caption: 'Travel With Confidence',
   },
 ];
