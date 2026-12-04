@@ -142,7 +142,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: 'Where is Godus Travel And Tour located?',
         answer:
-          'We are based in Kenyasi Bosore, Ashanti Region, Ghana. GPS address: 287-7460. You can also reach us remotely via WhatsApp - most of our clients book entirely through WhatsApp without needing to visit the office.',
+          'We are based in Kenyasi Bosore, Ashanti Region, Ghana. Address: AD 287_7460, Off Antoa Road. You can also reach us remotely via WhatsApp - most of our clients book entirely through WhatsApp without needing to visit the office.',
       },
       {
         question: 'What are your business hours?',
@@ -162,3 +162,4 @@ export const faqCategories: FaqCategory[] = [
     ],
   },
 ];
+

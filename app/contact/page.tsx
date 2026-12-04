@@ -50,7 +50,7 @@ const contactInfo = [
     value: 'Kenyasi Bosore, Ghana',
     href: 'https://maps.google.com/?q=Kenyasi+Bosore+Ghana',
     color: 'bg-[#F5D51B]/20 text-[#b89900]',
-    description: 'GPS: 287-7460',
+    description: 'AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road',
     external: true,
   },
 ];
@@ -194,9 +194,9 @@ export default function ContactPage() {
                 </div>
                 <address className="not-italic text-xs sm:text-sm text-gray-600 leading-relaxed space-y-1">
                   <p className="font-semibold text-gray-900">Godus Travel And Tour</p>
-                  <p>Kenyasi Bosore</p>
-                  <p>Ashanti Region, Ghana</p>
-                  <p className="text-xs text-gray-400 mt-1">GPS: 287-7460</p>
+                  <p>AD 287_7460</p>
+                  <p>Kenyasi Bosore, Ghana</p>
+                  <p>Off Antoa Road</p>
                 </address>
                 <a
                   href="https://maps.google.com/?q=Kenyasi+Bosore+Ghana"
@@ -241,10 +241,11 @@ export default function ContactPage() {
             />
           </div>
           <p className="text-center text-xs text-gray-400 mt-2">
-            Kenyasi Bosore, Ashanti Region, Ghana &bull; GPS: 287-7460
+            AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road
           </p>
         </div>
       </section>
     </>
   );
 }
+

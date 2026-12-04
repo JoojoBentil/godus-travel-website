@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Target, Eye, Heart, Globe, Users, Shield, CheckCircle, ArrowRight, MessageCircle } from 'lucide-react';
@@ -7,10 +7,10 @@ import { DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about Godus Travel And Tour — a premier travel agency based in Kenyasi Bosore, Ghana. Our mission, vision, values, and why travellers choose us.',
+  description: 'Learn about Godus Travel And Tour â€” a premier travel agency based in AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road. Our mission, vision, values, and why travellers choose us.',
   openGraph: {
     title: 'About Us | Godus Travel And Tour',
-    description: 'Godus Travel And Tour — your trusted partner for international and local tours from Ghana.',
+    description: 'Godus Travel And Tour â€” your trusted partner for international and local tours from Ghana.',
   },
 };
 
@@ -27,7 +27,7 @@ const whyUs = [
   'Personalised itineraries tailored to your interests and budget',
   'Expert knowledge of both Ghanaian and international destinations',
   'Seamless end-to-end travel coordination',
-  'Simple WhatsApp booking — no complex forms or systems',
+  'Simple WhatsApp booking â€” no complex forms or systems',
   'Responsive customer support throughout your journey',
   'Commitment to making travel accessible for every Ghanaian',
 ];
@@ -35,7 +35,7 @@ const whyUs = [
 export default function AboutPage() {
   return (
     <>
-      {/* ── Hero ── */}
+      {/* â”€â”€ Hero â”€â”€ */}
       <section className="relative py-20 sm:py-28 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/gallery/image5_polished_with_watermark.png" alt="About Godus Travel And Tour" fill className="object-cover" priority sizes="100vw" />
@@ -52,7 +52,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── Company Intro ── */}
+      {/* â”€â”€ Company Intro â”€â”€ */}
       <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -62,7 +62,7 @@ export default function AboutPage() {
                 Your Trusted Journey Partner
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4 text-sm sm:text-base">
-                Godus Travel And Tour is a premier travel agency headquartered in Kenyasi Bosore, Ghana. We are dedicated to crafting exceptional travel experiences that inspire, enrich, and create lasting memories for our clients.
+                Godus Travel And Tour is a premier travel agency headquartered in AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road. We are dedicated to crafting exceptional travel experiences that inspire, enrich, and create lasting memories for our clients.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4 text-sm sm:text-base">
                 Whether you are a first-time traveller eager to explore beyond Ghana's borders, or an experienced adventurer seeking a perfectly organised journey, we are your trusted partner from the first enquiry to your safe return home.
@@ -73,7 +73,7 @@ export default function AboutPage() {
               <WhatsAppButton message={DEFAULT_WHATSAPP_MESSAGE} label="Talk to Us on WhatsApp" size="md" className="rounded-xl" />
             </div>
 
-            {/* 2×2 photo grid */}
+            {/* 2Ã—2 photo grid */}
             <div className="grid grid-cols-2 gap-3 sm:gap-4 mt-6 lg:mt-0">
               {[
                 { src: '/images/gallery/image_polished_with_watermark.png',  alt: 'Godus Travel And Tour', offset: false },
@@ -90,7 +90,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── Mission & Vision ── */}
+      {/* â”€â”€ Mission & Vision â”€â”€ */}
       <section className="py-14 sm:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">
@@ -105,7 +105,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3">Our Mission</h3>
               <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-                To provide exceptional, personalised travel experiences that connect Ghanaians with the beauty of their own country and the wider world — with professionalism, care, and a genuine love of travel.
+                To provide exceptional, personalised travel experiences that connect Ghanaians with the beauty of their own country and the wider world â€” with professionalism, care, and a genuine love of travel.
               </p>
             </div>
             {/* Vision */}
@@ -115,14 +115,14 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3">Our Vision</h3>
               <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-                To become Ghana's most trusted and celebrated travel agency — known for transforming travel aspirations into reality and inspiring a generation of confident, curious Ghanaian travellers.
+                To become Ghana's most trusted and celebrated travel agency â€” known for transforming travel aspirations into reality and inspiring a generation of confident, curious Ghanaian travellers.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Values ── */}
+      {/* â”€â”€ Values â”€â”€ */}
       <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">
@@ -146,7 +146,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── Why Choose Us ── */}
+      {/* â”€â”€ Why Choose Us â”€â”€ */}
       <section className="py-14 sm:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -162,7 +162,7 @@ export default function AboutPage() {
                 Why Travellers Choose Godus
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5 text-sm sm:text-base">
-                We are not just selling tours — we are building lasting relationships with travellers who trust us to handle one of life's most exciting activities: travel.
+                We are not just selling tours â€” we are building lasting relationships with travellers who trust us to handle one of life's most exciting activities: travel.
               </p>
               <ul className="space-y-3 mb-7 sm:mb-8">
                 {whyUs.map((p) => (
@@ -183,7 +183,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── CTA ── */}
+      {/* â”€â”€ CTA â”€â”€ */}
       <section className="py-14 sm:py-16 bg-gradient-to-r from-[#13B9D5] to-[#64218F]">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3 sm:mb-4">Ready to Travel with Us?</h2>

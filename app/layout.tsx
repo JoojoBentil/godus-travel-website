@@ -66,7 +66,7 @@ const structuredData = {
   email: 'godustravelandtouragency848@gmail.com',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Kenyasi Bosore',
+    streetAddress: 'AD 287_7460, Kenyasi Bosore, Off Antoa Road',
     addressRegion: 'Ashanti Region',
     addressCountry: 'GH',
   },

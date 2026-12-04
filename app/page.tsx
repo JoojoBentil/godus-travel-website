@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -17,10 +17,10 @@ import { getWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 export const metadata: Metadata = {
   title: 'Godus Travel And Tour | Your Journey Begins Here',
   description:
-    'Godus Travel And Tour — premium travel experiences from Ghana. International tour packages and local tours within Ghana. Book via WhatsApp.',
+    'Godus Travel And Tour â€” premium travel experiences from Ghana. International tour packages and local tours within Ghana. Book via WhatsApp.',
   openGraph: {
     title: 'Godus Travel And Tour | Your Journey Begins Here',
-    description: 'Premium travel agency in Kenyasi Bosore, Ghana offering international and local tours.',
+    description: 'Premium travel agency in AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road offering international and local tours.',
   },
 };
 
@@ -46,10 +46,10 @@ export default function HomePage() {
 
   return (
     <>
-      {/* ── Hero ── */}
+      {/* â”€â”€ Hero â”€â”€ */}
       <Hero showScroll />
 
-      {/* ── Company Introduction ── */}
+      {/* â”€â”€ Company Introduction â”€â”€ */}
       <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -60,14 +60,14 @@ export default function HomePage() {
                 <span className="block text-[#13B9D5]">in Ghana</span>
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4 text-sm sm:text-base">
-                Based in Kenyasi Bosore, Ghana, Godus Travel And Tour is dedicated to crafting
+                Based in AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road, Godus Travel And Tour is dedicated to crafting
                 exceptional travel experiences for every type of traveller. Whether you dream of
                 exploring Ghana's rich cultural heritage or venturing to iconic destinations
                 around the globe, we bring your journey to life.
               </p>
               <p className="text-gray-600 leading-relaxed mb-7 text-sm sm:text-base">
                 We offer personalised international tour packages and expertly guided local tours
-                within Ghana — all planned with professionalism, care, and passion for travel.
+                within Ghana â€” all planned with professionalism, care, and passion for travel.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/about" className="btn-primary flex items-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl font-semibold text-sm">
@@ -101,7 +101,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Services ── */}
+      {/* â”€â”€ Services â”€â”€ */}
       <section className="py-14 sm:py-20 wave-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">
@@ -124,14 +124,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Destinations ── */}
+      {/* â”€â”€ Destinations â”€â”€ */}
       <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">
             <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Explore The World</p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-3 section-heading">Popular Destinations</h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base mt-4">
-              From the vibrant cities of West Africa to iconic international landmarks — your next adventure is waiting.
+              From the vibrant cities of West Africa to iconic international landmarks â€” your next adventure is waiting.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
@@ -154,14 +154,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Why Choose Godus ── */}
+      {/* â”€â”€ Why Choose Godus â”€â”€ */}
       <section className="py-14 sm:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">
             <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Why Travel With Us</p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-3 section-heading">Why Choose Godus</h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base mt-4">
-              We are more than a travel agency — we are your dedicated journey partner from the first enquiry to your safe return home.
+              We are more than a travel agency â€” we are your dedicated journey partner from the first enquiry to your safe return home.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -178,7 +178,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── FAQ Teaser ── */}
+      {/* â”€â”€ FAQ Teaser â”€â”€ */}
       <section className="py-14 sm:py-16 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
@@ -186,7 +186,7 @@ export default function HomePage() {
               <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">Quick Answers</p>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-4 leading-tight">Common Questions</h2>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
-                From booking and visa processing to car importation and real estate — find quick answers to our most frequently asked questions.
+                From booking and visa processing to car importation and real estate â€” find quick answers to our most frequently asked questions.
               </p>
               <Link href="/faq" className="btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm">
                 <HelpCircle size={16} /> View All FAQs <ArrowRight size={15} />
@@ -209,7 +209,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Photo Strip ── */}
+      {/* â”€â”€ Photo Strip â”€â”€ */}
       <section className="py-12 sm:py-16 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-7 sm:mb-10">
@@ -231,12 +231,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── CTA ── */}
+      {/* â”€â”€ CTA â”€â”€ */}
       <section className="relative py-16 sm:py-24 overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/images/gallery/image7_polished_with_watermark.png"
-            alt="Godus Travel And Tour — book your journey"
+            alt="Godus Travel And Tour â€” book your journey"
             fill className="object-cover" sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#13B9D5]/90 to-[#64218F]/80" />

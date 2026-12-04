@@ -142,16 +142,16 @@ export default function Footer() {
                 <div className="flex items-start gap-3 text-gray-400 text-sm">
                   <MapPin size={15} className="text-[#13B9D5] mt-0.5 flex-shrink-0" />
                   <span>
-                    Kenyasi Bosore, Ghana
-                    <br />
-                    <span className="text-xs text-gray-500">GPS: 287-7460</span>
+                    AD 287_7460<br />
+                    Kenyasi Bosore, Ghana<br />
+                    Off Antoa Road
                   </span>
                 </div>
               </li>
               <li>
                 <div className="flex items-start gap-3 text-gray-400 text-sm">
                   <Globe size={15} className="text-[#13B9D5] mt-0.5 flex-shrink-0" />
-                  <span>Kenyasi Bosore, Ashanti, Ghana</span>
+                  <span>Ashanti Region, Ghana</span>
                 </div>
               </li>
             </ul>
@@ -166,13 +166,14 @@ export default function Footer() {
             &copy; <FooterYear /> Godus Travel And Tour. All rights reserved.
           </p>
           <p className="text-gray-600 text-xs">
-            Kenyasi Bosore, Ghana &mdash; GPS: 287-7460
+            AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road
           </p>
         </div>
       </div>
     </footer>
   );
 }
+
 
 
 
