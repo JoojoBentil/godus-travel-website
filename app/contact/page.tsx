@@ -232,7 +232,7 @@ export default function ContactPage() {
           </h2>
           <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-200 h-56 sm:h-72">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127400.11220437!2d-2.2767!3d7.1900!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb95c76b3bef9b%3A0xa2e1cf52f27c7cae!2sKenyasi%2C%20Ghana!5e0!3m2!1sen!2sgh!4v1700000000000"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.0!2d-1.6232!3d6.6885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb9785ba4c3655%3A0xe4a7c8217adde8c1!2sGodus%20Travel%20And%20Tour!5e0!3m2!1sen!2sgh!4v1700000000000"
               width="100%" height="100%"
               style={{ border: 0 }}
               allowFullScreen loading="lazy"
