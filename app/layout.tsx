@@ -74,7 +74,11 @@ const structuredData = {
     { '@type': 'ContactPoint', telephone: '+233247301062', contactType: 'customer service' },
     { '@type': 'ContactPoint', telephone: '+233593253001', contactType: 'customer service', contactOption: 'WhatsApp' },
   ],
-  sameAs: [],
+  sameAs: [
+    'https://www.facebook.com/profile.php?id=61597407920376',
+    'https://www.instagram.com/godustravelandtouragency848/',
+    'https://www.youtube.com/@GODUSTRAVELANDTOURAGENCY',
+  ],
   priceRange: '$$',
   openingHoursSpecification: [
     { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday'], opens: '08:00', closes: '18:00' },
