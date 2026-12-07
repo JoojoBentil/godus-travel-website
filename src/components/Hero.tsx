@@ -7,36 +7,31 @@ import { getWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from '@/lib/whatsapp';
 
 interface HeroProps {
   title?: string;
-  subtitle?: string;
-  description?: string;
   image?: string;
   showScroll?: boolean;
   compact?: boolean;
 }
 
 const trustBadges = [
-  { icon: Globe,       label: 'Worldwide',    sub: 'Destinations'       },
-  { icon: ShieldCheck, label: 'Safe &',       sub: 'Reliable Travel'    },
-  { icon: Headphones,  label: '24/7',         sub: 'Customer Support'   },
+  { icon: Globe,       label: 'Worldwide',  sub: 'Destinations'    },
+  { icon: ShieldCheck, label: 'Safe &',     sub: 'Reliable Travel' },
+  { icon: Headphones,  label: '24/7',       sub: 'Customer Support'},
 ];
 
 export default function Hero({
   title = 'Discover The World With Godus Travel And Tour',
-  image = '/images/gallery/new hero background.png',   // ← your hero image
+  image = '/images/gallery/best back.png',
   showScroll = true,
   compact = false,
 }: HeroProps) {
 
-  /* ── Compact variant (page banners) ── */
+  /* ── Compact variant — page section banners ── */
   if (compact) {
     return (
       <section className="relative h-52 sm:h-64 md:h-80 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image
-            src={image}
-            alt="Godus Travel And Tour"
-            fill className="object-cover object-top" priority sizes="100vw"
-          />
+          <Image src={image} alt="Godus Travel And Tour" fill
+            className="object-cover object-center" priority sizes="100vw" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a1628]/85 to-[#0a1628]/50" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-6 text-center">
@@ -50,82 +45,97 @@ export default function Hero({
 
   /* ── Full hero ── */
   return (
-    <section className="relative min-h-[100svh] flex items-center overflow-hidden bg-[#050d1f]">
+    <section className="relative min-h-[100svh] flex flex-col overflow-hidden bg-[#050d1f]">
 
-      {/* Background — solid deep navy, replaced by hero image once uploaded */}
+      {/* ── Background image ── */}
       <div className="absolute inset-0">
-        {/* Hero background image — place yours at /public/images/hero-bg.png */}
         <Image
           src={image}
-          alt="Godus Travel And Tour hero background"
+          alt="Godus Travel And Tour"
           fill
-          className="object-cover object-center opacity-90"
+          className="object-cover object-center sm:object-center"
           priority
           sizes="100vw"
         />
-        {/* Deep navy overlay — heavier on left so text is readable */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#050d1f]/95 via-[#050d1f]/70 to-[#050d1f]/20" />
+        {/* On mobile: heavier overall overlay so text is readable over the globe */}
+        <div className="absolute inset-0 bg-[#050d1f]/70 sm:bg-transparent" />
+        {/* On sm+: left-heavy gradient so globe on right stays visible */}
+        <div className="absolute inset-0 hidden sm:block bg-gradient-to-r from-[#050d1f]/92 via-[#050d1f]/65 to-[#050d1f]/10" />
         {/* Bottom fade */}
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#050d1f] to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-[#050d1f] to-transparent" />
       </div>
 
-      {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-48 sm:pt-56 pb-24 sm:pb-32">
+      {/* ── Top bar: Logo + tagline ── */}
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-20 sm:pt-24 flex items-center justify-between">
 
-        {/* "Your Journey Begins Here" — top right, sits below the navbar */}
-        <div className="absolute top-24 right-5 sm:right-8 lg:right-12">
-          <div className="inline-flex items-center gap-2 bg-[#F5D51B]/20 border border-[#F5D51B]/40 backdrop-blur-sm rounded-full px-4 py-1.5 shadow-lg">
-            <Plane size={14} className="text-[#F5D51B]" />
-            <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide whitespace-nowrap">
-              Your Journey Begins Here
-            </span>
+        {/* Logo — left */}
+        <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
+          <div className="relative w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0">
+            <Image
+              src="/images/gallery/hero logo.jpeg"
+              alt="Godus Travel And Tour Logo"
+              fill
+              className="object-contain drop-shadow-xl"
+              priority
+            />
           </div>
+        </Link>
+
+        {/* Tagline pill — right */}
+        <div className="inline-flex items-center gap-1.5 bg-[#F5D51B]/20 border border-[#F5D51B]/40 backdrop-blur-sm rounded-full px-3 sm:px-4 py-1.5 shadow-lg">
+          <Plane size={12} className="text-[#F5D51B] flex-shrink-0" />
+          <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide whitespace-nowrap">
+            Your Journey Begins Here
+          </span>
         </div>
+      </div>
 
-        <div className="max-w-xl lg:max-w-2xl">
+      {/* ── Main content ── */}
+      <div className="relative z-10 flex-1 flex items-center w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-10 sm:py-16">
+        <div className="w-full sm:max-w-lg lg:max-w-xl">
 
-          {/* Main headline */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-[1.1] mb-5 drop-shadow-2xl">
+          {/* Headline */}
+          <h1 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-[1.1] mb-4 sm:mb-5 drop-shadow-2xl">
             Tell us where<br />
             do you want{' '}
             <span className="text-[#F5D51B]">to go</span>
           </h1>
 
           {/* Sub-headline */}
-          <p className="text-white/75 text-base sm:text-lg mb-8 leading-relaxed">
+          <p className="text-white/80 text-sm sm:text-base md:text-lg mb-7 sm:mb-8 leading-relaxed max-w-sm sm:max-w-none">
             and we will make your dream journey a reality — flights, visas, hotels, and more, all handled for you.
           </p>
 
           {/* CTA buttons */}
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-12 sm:mb-16">
+          <div className="flex flex-col xs:flex-row sm:flex-row gap-3 mb-10 sm:mb-14">
             <Link
               href="/plan-your-trip"
-              className="inline-flex items-center justify-center gap-2 bg-[#F5D51B] hover:bg-yellow-400 text-gray-900 font-bold px-7 py-4 rounded-full text-sm sm:text-base transition-all shadow-2xl shadow-[#F5D51B]/30 w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-2 bg-[#F5D51B] hover:bg-yellow-400 active:scale-95 text-gray-900 font-bold px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition-all shadow-2xl shadow-[#F5D51B]/30"
             >
-              <Plane size={18} />
+              <Plane size={16} />
               Place your plan to say YES!
             </Link>
             <a
               href={getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE)}
               target="_blank" rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-white/40 hover:border-white text-white font-semibold px-7 py-4 rounded-full text-sm sm:text-base transition-all w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-white/40 hover:border-white active:scale-95 text-white font-semibold px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition-all"
             >
-              <Gift size={18} />
+              <Gift size={16} />
               Book on WhatsApp
             </a>
           </div>
 
           {/* Trust badges */}
-          <div className="flex flex-wrap gap-4 sm:gap-6">
+          <div className="flex flex-wrap gap-3 sm:gap-6">
             {trustBadges.map((badge, i) => (
-              <div key={badge.label} className="flex items-center gap-2.5">
-                {i > 0 && <div className="hidden sm:block w-px h-8 bg-white/15" />}
-                <div className="bg-[#F5D51B]/15 rounded-full p-2 flex-shrink-0">
-                  <badge.icon size={16} className="text-[#F5D51B]" />
+              <div key={badge.label} className="flex items-center gap-2">
+                {i > 0 && <div className="hidden sm:block w-px h-7 bg-white/15" />}
+                <div className="bg-[#F5D51B]/15 rounded-full p-1.5 sm:p-2 flex-shrink-0">
+                  <badge.icon size={14} className="text-[#F5D51B]" />
                 </div>
                 <div>
-                  <p className="text-white font-semibold text-xs sm:text-sm leading-tight">{badge.label}</p>
-                  <p className="text-white/55 text-xs leading-tight">{badge.sub}</p>
+                  <p className="text-white font-semibold text-xs leading-tight">{badge.label}</p>
+                  <p className="text-white/50 text-xs leading-tight">{badge.sub}</p>
                 </div>
               </div>
             ))}
@@ -135,9 +145,11 @@ export default function Hero({
 
       {/* Scroll hint */}
       {showScroll && (
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 animate-bounce">
-          <div className="w-5 h-8 rounded-full border-2 border-white/30 flex items-start justify-center pt-1">
-            <div className="w-1 h-2 rounded-full bg-white/50 animate-pulse" />
+        <div className="relative z-10 pb-6 flex justify-center">
+          <div className="flex flex-col items-center gap-1 animate-bounce">
+            <div className="w-5 h-8 rounded-full border-2 border-white/30 flex items-start justify-center pt-1">
+              <div className="w-1 h-2 rounded-full bg-white/50 animate-pulse" />
+            </div>
           </div>
         </div>
       )}
