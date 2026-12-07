@@ -69,13 +69,13 @@ export default function Hero({
       <div className="relative z-20 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-20 sm:pt-24 flex items-center justify-between">
 
         {/* Logo — left */}
-        <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
-          <div className="relative w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0">
+        <Link href="/" className="flex items-center flex-shrink-0">
+          <div className="relative w-32 h-32 sm:w-40 sm:h-40 flex-shrink-0">
             <Image
-              src="/images/gallery/hero logo.jpeg"
+              src="/images/gallery/trans Logo.png"
               alt="Godus Travel And Tour Logo"
               fill
-              className="object-contain drop-shadow-xl"
+              className="object-contain drop-shadow-2xl"
               priority
             />
           </div>
