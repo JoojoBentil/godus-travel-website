@@ -22,7 +22,7 @@ const trustBadges = [
 
 export default function Hero({
   title = 'Discover The World With Godus Travel And Tour',
-  image = '/images/hero.png',   // ← your hero image
+  image = '/images/gallery/new hero background.png',   // ← your hero image
   showScroll = true,
   compact = false,
 }: HeroProps) {
@@ -70,16 +70,19 @@ export default function Hero({
       </div>
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-24 sm:py-32">
-        <div className="max-w-xl lg:max-w-2xl">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-48 sm:pt-56 pb-24 sm:pb-32">
 
-          {/* Tag line */}
-          <div className="inline-flex items-center gap-2 bg-[#F5D51B]/15 border border-[#F5D51B]/30 rounded-full px-4 py-1.5 mb-6">
+        {/* "Your Journey Begins Here" — top right, sits below the navbar */}
+        <div className="absolute top-24 right-5 sm:right-8 lg:right-12">
+          <div className="inline-flex items-center gap-2 bg-[#F5D51B]/20 border border-[#F5D51B]/40 backdrop-blur-sm rounded-full px-4 py-1.5 shadow-lg">
             <Plane size={14} className="text-[#F5D51B]" />
-            <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide">
+            <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide whitespace-nowrap">
               Your Journey Begins Here
             </span>
           </div>
+        </div>
+
+        <div className="max-w-xl lg:max-w-2xl">
 
           {/* Main headline */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-[1.1] mb-5 drop-shadow-2xl">
