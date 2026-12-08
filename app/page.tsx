@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import PromoVideo from '@/components/PromoVideo';
 import {
   Globe, Shield, Clock, Users,
   Star, ArrowRight, MessageCircle, CheckCircle, HelpCircle,
@@ -48,6 +49,36 @@ export default function HomePage() {
     <>
       {/* â”€â”€ Hero â”€â”€ */}
       <Hero showScroll />
+
+
+      {/* Promotional Video */}
+      <section className="py-14 sm:py-20 bg-gray-900">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8 sm:mb-10">
+            <p className="text-[#13B9D5] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-3">
+              Watch &amp; Discover
+            </p>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
+              Experience the World with{' '}
+              <span className="text-[#13B9D5]">Godus Travel</span>
+            </h2>
+            <p className="text-gray-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+              Discover exciting destinations, unforgettable experiences and travel opportunities with Godus Travel And Tour.
+            </p>
+          </div>
+          <PromoVideo src="/videos/video.mp4" title="Godus Travel And Tour" />
+          <div className="text-center mt-8">
+            <a
+              href={getWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-whatsapp inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm shadow-lg"
+            >
+              <MessageCircle size={16} /> Book Your Journey on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* â”€â”€ Company Introduction â”€â”€ */}
       <section className="py-14 sm:py-20 bg-white">
