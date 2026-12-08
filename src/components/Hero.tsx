@@ -65,6 +65,35 @@ export default function Hero({
         <div className="absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-[#050d1f] to-transparent" />
       </div>
 
+      {/* ── Floating snowflakes ── */}
+      <div className="absolute inset-0 z-10 pointer-events-none overflow-hidden">
+        {[
+          { left: '5%',  top: '15%', size: 16, delay: '0s',   dur: '6s'  },
+          { left: '12%', top: '40%', size: 10, delay: '1s',   dur: '8s'  },
+          { left: '20%', top: '70%', size: 14, delay: '2s',   dur: '7s'  },
+          { left: '35%', top: '20%', size: 8,  delay: '0.5s', dur: '9s'  },
+          { left: '50%', top: '60%', size: 12, delay: '3s',   dur: '6s'  },
+          { left: '65%', top: '10%', size: 10, delay: '1.5s', dur: '8s'  },
+          { left: '75%', top: '50%', size: 16, delay: '2.5s', dur: '7s'  },
+          { left: '85%', top: '30%', size: 8,  delay: '0s',   dur: '10s' },
+          { left: '92%', top: '75%', size: 12, delay: '4s',   dur: '6s'  },
+          { left: '45%', top: '85%', size: 10, delay: '1s',   dur: '9s'  },
+        ].map((flake, i) => (
+          <div
+            key={i}
+            className="absolute text-white opacity-40"
+            style={{
+              left: flake.left,
+              top: flake.top,
+              fontSize: `${flake.size}px`,
+              animation: `snowfall ${flake.dur} linear ${flake.delay} infinite`,
+            }}
+          >
+            ❄
+          </div>
+        ))}
+      </div>
+
       {/* ── Top bar: Logo + tagline ── */}
       <div className="relative z-20 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-20 sm:pt-24 flex items-center justify-between">
 
@@ -72,8 +101,8 @@ export default function Hero({
         <Link href="/" className="flex items-center flex-shrink-0">
           <div className="relative w-32 h-32 sm:w-40 sm:h-40 flex-shrink-0">
             <Image
-              src="/images/gallery/trans Logo.png"
-              alt="Godus Travel And Tour Logo"
+              src="/images/gallery/Godus Christmas Travel Logo.png"
+              alt="Godus Travel And Tour Christmas Logo"
               fill
               className="object-contain drop-shadow-2xl"
               priority
@@ -82,11 +111,18 @@ export default function Hero({
         </Link>
 
         {/* Tagline pill — right */}
-        <div className="inline-flex items-center gap-1.5 bg-[#F5D51B]/20 border border-[#F5D51B]/40 backdrop-blur-sm rounded-full px-3 sm:px-4 py-1.5 shadow-lg">
-          <Plane size={12} className="text-[#F5D51B] flex-shrink-0" />
-          <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide whitespace-nowrap">
-            Your Journey Begins Here
-          </span>
+        <div className="flex flex-col items-end gap-2">
+          {/* Christmas badge */}
+          <div className="inline-flex items-center gap-1.5 bg-[#CC0000]/80 border border-red-400/40 backdrop-blur-sm rounded-full px-3 py-1 shadow-lg">
+            <span className="text-white font-semibold text-xs tracking-wide whitespace-nowrap">🎄 Merry Christmas!</span>
+          </div>
+          {/* Tagline */}
+          <div className="inline-flex items-center gap-1.5 bg-[#F5D51B]/20 border border-[#F5D51B]/40 backdrop-blur-sm rounded-full px-3 sm:px-4 py-1.5 shadow-lg">
+            <Plane size={12} className="text-[#F5D51B] flex-shrink-0" />
+            <span className="text-[#F5D51B] font-semibold text-xs sm:text-sm tracking-wide whitespace-nowrap">
+              Your Journey Begins Here
+            </span>
+          </div>
         </div>
       </div>
 
