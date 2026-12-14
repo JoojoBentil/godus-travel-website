@@ -198,11 +198,20 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-gray-500 text-sm text-center sm:text-left">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col md:flex-row items-center justify-between gap-3">
+          <p className="text-gray-500 text-sm text-center md:text-left">
             &copy; <FooterYear /> Godus Travel And Tour. All rights reserved.
           </p>
-          <p className="text-gray-600 text-xs">
+          <p className="text-gray-400 text-xs text-center">
+            Created by{' '}
+            <a
+              href="mailto:bentilowususamuel@gmail.com"
+              className="text-[#13B9D5] font-medium hover:underline transition-colors"
+            >
+              JBen IT Consultant
+            </a>
+          </p>
+          <p className="text-gray-600 text-xs text-center md:text-right">
             AD 287_7460, Kenyasi Bosore, Ghana, Off Antoa Road
           </p>
         </div>
